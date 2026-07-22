@@ -2,6 +2,7 @@
 
 Because you are new to the system, you are not considered an admin. We use 'dh' as our admin access protocol.**
 
+### Setting your account as admin
 ```
 go to --> phpmyadmin ---> Your DB ---> accounts ---> Your username ---> Click Edit ---> find dh ---> change from 0 to 1 ---> click Go
 ```
