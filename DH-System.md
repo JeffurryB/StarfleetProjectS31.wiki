@@ -1,4 +1,3 @@
-# DH System
 **This system allows a DH to select an active or inactive user and adjust their information per request.  Use the following form for all Service Jacket change requests.  This also allows a dh to set a user as active or inactive.**
 
 ### Service Jacket Change Request
