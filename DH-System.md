@@ -1,0 +1,27 @@
+# DH System
+**This system allows a DH to select an active or inactive user and adjust their information per request.  Use the following form for all Service Jacket change requests.  This also allows a dh to set a user as active or inactive.**
+
+### Service Jacket Change Request
+```
+Species:
+Gender:
+Languages:
+Religion:
+Hght/Wght:
+Hair / Eyes:
+Blood Metric:
+Marital Status:
+Spouse Name:
+Mother:
+Father:
+Children:
+Siblings:
+Medical & Physiologic Constraints
+
+Distinguishing Anatomical Features
+
+Sub-System Miscellaneous Archives
+```
+**Some information can not be changed via this form, such as Rank, Division, Promotions**
+
+**Exams passed is auto populated when you pass a class exam!**
