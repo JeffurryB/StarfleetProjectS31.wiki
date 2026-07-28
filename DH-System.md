@@ -2,6 +2,16 @@
 
 ### Service Jacket Change Request
 ```
+Display Name:
+Username:
+Email Address:
+Rank: (Admin set only)
+Title ID: (Admin set only)
+Division ID: (Admin set only)
+Join Date: (Admin set only)
+Place of Birth:
+Active or Inactive: (Admin set only)
+Division Head: (Admin set only)
 Species:
 Gender:
 Languages:
@@ -21,6 +31,6 @@ Distinguishing Anatomical Features
 
 Sub-System Miscellaneous Archives
 ```
-**Some information can not be changed via this form, such as Rank, Division, Promotions**
+**Some information can not be changed via this form, such as Promotions**
 
 **Exams passed is auto populated when you pass a class exam!**
