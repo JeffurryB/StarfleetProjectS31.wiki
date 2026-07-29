@@ -1,0 +1,1 @@
+**This file is your main config file for your site.  This _MUST_ be setup before you use setup.php as the setup page will not work correctly unless you have this file configured.**
