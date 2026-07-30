@@ -1,4 +1,4 @@
-**To see the latest site functions, please check out our demo site.**
+**To see the latest site functions, please check out our demo site.  Most Edit Functions are Locked in this demo, but they DO work.**
 
 https://demo-rpgroup.infinityfree.me/
 
