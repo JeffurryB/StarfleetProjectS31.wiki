@@ -9,6 +9,7 @@ Rank: (Admin set only)
 Title ID: (Admin set only)
 Division ID: (Admin set only)
 Join Date: (Admin set only)
+Promotions: (Admin set only)
 Place of Birth:
 Active or Inactive: (Admin set only)
 Division Head: (Admin set only)
@@ -31,6 +32,6 @@ Distinguishing Anatomical Features
 
 Sub-System Miscellaneous Archives
 ```
-**Some information can not be changed via this form, such as Promotions**
+**Updated to reflect that promotions can now be changed by an admin**
 
 **Exams passed is auto populated when you pass a class exam!**
