@@ -1,9 +1,4 @@
-**Title of File: class name, number, and author in the format ABC-123_FIRTNAME_LASNAME.txt**
-
-**All other text for the file on its own line.**
-
-**Because the website can now play classes by reading the txt file on the page, Sound and texture UUIDs are no longer supported.**
-**However, the original format can still be used in world if your LSL is coded correctly.**
+**Title of File: exam name, number, and author in the format ABC-123_FIRTNAME_LASNAME.txt**
 
 ### Exams Format
 
