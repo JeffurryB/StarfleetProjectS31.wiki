@@ -4,6 +4,8 @@
 # SETUP CONFIG.PHP FIRST
 **Setup the config.php information for your SQL DB _FISRT_!!!  If you do not, the website will not run correctly.**
 
+***
+
 ## Fleet Configuration
 Full Group Name:
 
