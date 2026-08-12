@@ -2,11 +2,17 @@
 
 ```
 <?php
+//--------------------------------
+// SET THE FOLLOWING UP BELOW
+//--------------------------------
 $DB_SERVER = "YOUR SERVER NAME";
 $DB_USERNAME = "DB USERNAME";
 $DB_PASSWORD = "DB PASSWORD";
 $DB_DATABASE = "DB NAME";
 $DB_PORT = "DB PORT NUMBER";
+//------------------------------------------------------
+// DO NOT EDIT BELOW UNLESS YOU KNOW WHAT YOU ARE DOING
+//-------------------------------------------------------
 $db = mysqli_connect($DB_SERVER, $DB_USERNAME, $DB_PASSWORD,$DB_DATABASE, $DB_PORT);
 if(mysqli_connect_errno()) { die('Databse Connection Error - ' . mysqli_connect_error());}
 // SECURITY FIX: Check for and auto-inject dynamic secure JSON configuration attributes
