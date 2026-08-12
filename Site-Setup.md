@@ -1,6 +1,8 @@
 # Site Setup v0.2.5
 **The following documentation is for the setup page to setup your new Star Trek RP Website. After setup is complete, this page must be deleted, it does contain a lockout feature to stop someone from running setup again, but the page should still be deleted after setup is done.**
 
+# SETUP CONFIG.PHP FIRST
+**Setup the config.php information for your SQL DB _FISRT_!!!  If you do not, the website will not run correctly.**
 
 ## Fleet Configuration
 Full Group Name:
