@@ -16,4 +16,4 @@ QUESTION:What time period is YOUR GROUP universe set in?
 
 **This format is for every question and selection, as the exams are loaded on the exams webpage, the answers are not.  The system auto grades them, if they fail, it allows 1 retake, if they fail again, they are locked out until their DH requests a reset**
 
-_**Please note, in a future release, a DH will be able to manually add a passing exam if the member took the class in world and not via website.**_
+_**There is now the option for a DH to add a class to a users account if they have taken it in SL or OS.  This is done via Teacher Terminal.**_
